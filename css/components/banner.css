@@ -1,0 +1,26 @@
+.banner {
+  background-image: url("../../images/background.png");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 200px 0;
+}
+
+.banner h1 {
+  color: white;
+}
+
+.banner p {
+  color: white;
+  font-family: Open Sans;
+}
+
+.btn-banner {
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 30px;
+  background-color: #1EDD88;
+  text-decoration: none;
+  color: white;
+}
